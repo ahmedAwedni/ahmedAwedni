@@ -50,9 +50,9 @@ I work across both technical and artistic pipelines - designing, prototyping, an
 ## 🚀 What I Focus On
 
 - Gameplay systems & mechanics design  
-- Full-cycle solo development  
+- Level Design
+- Narrative Design
 - Brainstorming & rapid prototyping
-- Player experience & game feel
 
 Check some of demo games here : https://thehero10.itch.io   
 
@@ -60,8 +60,8 @@ Check some of demo games here : https://thehero10.itch.io
 
 ## ⚡ Currently Up To
 
-- 🌱 **Working on:** An online multiplayer turn-based RPG for mobile (my very first online game project!)
-- 🧠 **Learning:** Online multiplayer architecture and network handling in Unity
+- 🌱 **Working on:** VR restaurant simulation game (with a unique twist of course 😉)
+- 🧠 **Learning:** open world map design
 - 🎮 **Playing:** *D&D Battlemarked*
 
 ---
