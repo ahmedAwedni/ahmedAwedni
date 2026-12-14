@@ -54,7 +54,8 @@ I work across both technical and artistic pipelines - designing, prototyping, an
 - Narrative Design
 - Brainstorming & rapid prototyping
 
-Check some of demo games here : https://thehero10.itch.io   
+Check some of demo games here : https://thehero10.itch.io
+Check my Portfolio here : https://ahmed-awedni-portfolio.web.app
 
 ---
 
