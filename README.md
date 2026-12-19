@@ -1,7 +1,7 @@
 <!-- HERO SECTION -->
 
 <h1 align="center">Ahmed Awedni</h1>
-<h3 align="center">Gamer • Game Developer • Game Artist</h3>
+<h3 align="center">Gamer • Game Designer • Game Developer</h3>
 
 <p align="center">
   <i>"Building with the precision of a developer, the eye of a designer, and the heart of a gamer"</i>
@@ -34,6 +34,7 @@ Always exploring.
 
 ### 🎮 Engines
 ![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
+![Unreal Engine 5](https://img.shields.io/badge/Unreal%20Engine%205-0E1128?style=for-the-badge&logo=unrealengine&logoColor=white)
 ![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)
 ![GDevelop](https://img.shields.io/badge/GDevelop-4B4BFF?style=for-the-badge)
 
@@ -56,7 +57,7 @@ I work across both technical and artistic pipelines - designing, prototyping, an
 
 Check some of demo games here : https://thehero10.itch.io
 
-Check my Portfolio here : https://ahmed-awedni-portfolio.web.app
+Check my Portfolio here : https://ahmedawedni.com
 
 ---
 
