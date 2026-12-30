@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="88" viewBox="0 0 560 88" role="img" aria-label="Explore My Interactive Portfolio — ahmedawedni.com">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#131126"/>
+      <stop offset="50%" stop-color="#1E1B3A"/>
+      <stop offset="100%" stop-color="#121024"/>
+    </linearGradient>
+    <linearGradient id="goldBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9A7824"/>
+      <stop offset="30%" stop-color="#F5DC87"/>
+      <stop offset="50%" stop-color="#D4AF37"/>
+      <stop offset="70%" stop-color="#F5DC87"/>
+      <stop offset="100%" stop-color="#9A7824"/>
+    </linearGradient>
+    <radialGradient id="aura" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F5DC87" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#F5DC87" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#F5DC87" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="4" y="4" width="552" height="80" rx="12" ry="12"/>
+    </clipPath>
+    <style>
+      .sheen-bar { animation: sweep 5.5s ease-in-out infinite; }
+      @keyframes sweep {
+        0%, 60% { transform: translateX(-220px); }
+        100% { transform: translateX(760px); }
+      }
+    </style>
+  </defs>
+
+  <!-- Outer shadow frame -->
+  <rect x="2" y="2" width="556" height="84" rx="14" ry="14" fill="#0A0916"/>
+
+  <!-- Main plaque -->
+  <rect x="4" y="4" width="552" height="80" rx="12" ry="12" fill="url(#bg)" stroke="url(#goldBorder)" stroke-width="1.75"/>
+
+  <!-- Subtle warm ambient aura -->
+  <rect x="4" y="4" width="552" height="80" rx="12" ry="12" fill="url(#aura)"/>
+
+  <!-- Animated golden sheen -->
+  <g clip-path="url(#cardClip)">
+    <rect class="sheen-bar" x="0" y="0" width="140" height="88" fill="url(#sheen)" transform="skewX(-22)"/>
+  </g>
+
+  <!-- Inner filigree border -->
+  <rect x="9.5" y="9.5" width="541" height="69" rx="8" ry="8" fill="none" stroke="#D4AF37" stroke-opacity="0.35" stroke-width="0.9"/>
+
+  <!-- Corner diamond ornaments -->
+  <polygon points="18,14 21.5,17.5 18,21 14.5,17.5" fill="#F5DC87" fill-opacity="0.85"/>
+  <polygon points="542,14 545.5,17.5 542,21 538.5,17.5" fill="#F5DC87" fill-opacity="0.85"/>
+  <polygon points="18,67 21.5,70.5 18,74 14.5,70.5" fill="#F5DC87" fill-opacity="0.85"/>
+  <polygon points="542,67 545.5,70.5 542,74 538.5,70.5" fill="#F5DC87" fill-opacity="0.85"/>
+
+  <!-- Left Golden Compass / Star Medallion -->
+  <g transform="translate(52, 44)">
+    <circle cx="0" cy="0" r="20" fill="#131126" stroke="url(#goldBorder)" stroke-width="1.4"/>
+    <circle cx="0" cy="0" r="15.5" fill="none" stroke="#D4AF37" stroke-opacity="0.38" stroke-width="0.8" stroke-dasharray="2 2"/>
+    <path d="M0,-12 L2.8,-2.8 L12,0 L2.8,2.8 L0,12 L-2.8,2.8 L-12,0 L-2.8,-2.8 Z" fill="url(#goldBorder)"/>
+    <circle cx="0" cy="0" r="2.2" fill="#131126"/>
+  </g>
+
+  <!-- Title & Subtitle -->
+  <text x="88" y="39" fill="#FBF3DC" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700" letter-spacing="1.35">EXPLORE MY INTERACTIVE PORTFOLIO</text>
+  <text x="88" y="60" fill="#DFC88E" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.8" font-weight="500" letter-spacing="0.45">ahmedawedni.com  •  Game Design · Systems · Level &amp; Narrative</text>
+
+  <!-- Right Action Arrow Emblem -->
+  <g transform="translate(506, 44)">
+    <circle cx="0" cy="0" r="16" fill="#D4AF37" fill-opacity="0.16" stroke="url(#goldBorder)" stroke-width="1.2"/>
+    <path d="M-5.5,0 L5,0 M1,-4.5 L5.5,0 L1,4.5" fill="none" stroke="#F5DC87" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
